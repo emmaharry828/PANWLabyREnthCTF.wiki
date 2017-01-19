@@ -1,0 +1,38 @@
+Welcome to the PANWLabyREnthCTF wiki!
+# challenger 1 solution.
+After download first challenger AntiD.exe, which name give a guess hint it has some auti technology used. First simplely check with PEID,you will find it is packed by UPX. 
+![UPX packed](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/master/upx-packed.bmp)
+
+Another hints, you realized it is packed, by using String utility, very limited number of meaningful string and 5 API names which is common found in packers. 
+ ...
+LoadLibraryA
+GetProcAddress
+VirtualProtect
+VirtualAlloc
+VirtualFree
+ExitProcess
+...
+
+No suprise, after try UPX -d  it is not a standard UPX packer. either try other UPS unpacker or need to manually unpacked it. 
+After manually unpacked the executable and dump it out, then we found more function related API and meaningful string:) such as:
+...
+Figure the key out: 
+Well done! A+! You get a gold star!
+You wrong, why you so wrong at this?
+....
+GetCurrentProcess
+IsDebuggerPresent
+CheckRemoteDebuggerPresent
+InitializeSListHead
+GetSystemTimeAsFileTime
+GetCurrentThreadId
+GetCurrentProcessId
+QueryPerformanceCounter
+IsProcessorFeaturePresent
+TerminateProcess
+SetUnhandledExceptionFilter
+UnhandledExceptionFilter
+GetModuleHandleW
+...
+Using the "Well done! A+! You get a gold star!", with cross-reference in Ida, we found the function using to check user input password and named it "CheckPassd".
+
