@@ -35,4 +35,4 @@ UnhandledExceptionFilter
 GetModuleHandleW
 ...
 Using the "Well done! A+! You get a gold star!", with cross-reference in Ida, we found the function using to check user input password and named it "CheckPassd".
-
+[check passwd function](https://github.com/emmaharry828)
