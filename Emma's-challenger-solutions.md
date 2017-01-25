@@ -1,4 +1,4 @@
-Welcome to the PANWLabyREnthCTF wiki! PANW CTF challenger is fun, instead of using common brout force algrith to decryption key, I design some interesting algrithyms to solve these solutions.  
+Welcome to the PANWLabyREnthCTF wiki! PANW CTF challenger is fun, instead of using common brout force algrithm to decryption key, I design some interesting algrithyms to solve these solutions.  this wiki is used to doc the my different solutions from solutions provided by PANW researchers.
 # challenger 1 solution.
 After download first challenger AntiD.exe, which name give a guess hint it has some auti technology used. First simplely check with PEID,you will find it is packed by UPX.  
 
