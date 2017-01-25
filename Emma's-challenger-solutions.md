@@ -36,6 +36,6 @@ GetModuleHandleW
 ...  
 Using the "Well done! A+! You get a gold star!", with cross-reference in Ida, we found the function using to check user input password and named it "CheckPassd".
 ![](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/ch1-pwdCheck.bmp)  
-Inside CheckPassd function, we can found encrypted key stored. looking at the encrypted logic[key-encoding](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/challenger1-encoding.txt), the encryption process is reversiable. so write the code to decrypt the string:  
+Inside CheckPassd function, we can found encrypted key stored. looking at the encrypted logic [key-encoding](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/challenger1-encoding.txt), the encryption process is reversiable. so write the code to decrypt the string:  
 [decryption code](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/ch1_key.py)
 
