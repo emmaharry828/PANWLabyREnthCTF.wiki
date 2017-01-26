@@ -1,6 +1,6 @@
 Welcome to the PANWLabyREnthCTF wiki! PANW CTF challenger is fun, instead of using common brout force algrithm to decryption key, I design some interesting algrithyms to solve these solutions.  this wiki is used to doc the my different solutions from solutions provided by PANW researchers.
 # challenger 1 solution.
-****Key points for challenger1:  
+**Key points for challenger1**:  
 1. customalized UPX packer is used, either use PE-explor or manually unpack it in debugger.  
 2. Several common anti-debug technology is applied. But static analysis alone is enough to get key. No need to dealing anti-debugging.   
 3. Encoding algorithm have plus and minus operation, but still reversible due to XOR operation, so an efficient decoding calcuation is better than brute force.  
