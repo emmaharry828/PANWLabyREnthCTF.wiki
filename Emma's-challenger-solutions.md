@@ -21,7 +21,7 @@ VirtualAlloc
 VirtualFree  
 ExitProcess  
 ...
-No suprise, after try UPX -d  it is not a standard UPX packer. either try other UPS unpacker or need to manually unpacked it. 
+No suprise, after try UPX -d  it is not a standard UPX packer. either try other UPS unpacker or need to manually unpacked it.   
 **Identify the Key**
 ***
 
