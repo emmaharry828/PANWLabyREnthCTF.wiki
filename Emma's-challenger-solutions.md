@@ -22,6 +22,9 @@ VirtualFree
 ExitProcess  
 ...
 No suprise, after try UPX -d  it is not a standard UPX packer. either try other UPS unpacker or need to manually unpacked it. 
+**Identify the Key**
+***
+
 After manually unpacked the executable and dump it out, then we found more function related API and meaningful string:) such as:  
 ...
 Figure the key out: 
