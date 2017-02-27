@@ -83,6 +83,5 @@ when all the check are by-passed, the right image will be generated:
 we can get  generated jpg file
 
 ![answer.jpg](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/answer.jpg)
-
 Then save raw binary to [ch3_raw.txt](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_raw.txt), after clean the space and carriage,etc with code [bit_trim.py](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_bin_trim.py), we can translate binary to asiic with code [bin2as.py](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_bin2as.py)
 
