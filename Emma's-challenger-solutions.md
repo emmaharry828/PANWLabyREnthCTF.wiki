@@ -53,3 +53,13 @@ Using the "Well done! A+! You get a gold star!", with cross-reference in Ida, we
 Inside CheckPassd function, we can found encrypted key stored. looking at the encrypted logic [key-encoding](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/challenger1-encoding.txt), the encryption process is reversiable. so write the code to decrypt the string:  
 [decryption code](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch1/ch1_key.py)
 
+
+
+# challenger 2 solution.
+Challenger2 is a windows .NET solution. IDA pro can use for static analysis, but dnSpy is better: besides both has decompile and debug function, it does better job for object layout display: form method and property. A quick check of all method, it is straightforward to focus on key_click :), revealing the "secret piano click sequence". that is good part of dynamic analysis: with debugging mode, when you play the piano with fun, the debugger bring you attention to the right method key_click:
+
+
+At the ending of key_click method, you get rewards :): when playing the right piano piece,you found another method: do_a_thing :). it is dropper and loader: drop a mp4(Babby.mp4) and play it with micosoft media player library dll (WMPLib.DLL). When mp4 is playing, the background form looping the key :).
+
+
+One funny thing I want to share: personally I think ch2 is most easier one in all the challengers, but it took me most time, almost a week for two reasons: 1. when i first submit the key, i mistakely use a "0" instead of a "O", so it fails, that lead me to think this challenger hide another key somewhere :). 2. I spend a lot time try to find the "hidden right key" in application and in dropped mp4. almost tried all Steganography Tools :). Hmm...
