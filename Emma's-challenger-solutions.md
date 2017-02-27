@@ -71,3 +71,19 @@ One funny thing I want to share: personally I think ch2 is easiest one of all th
 # challenger 3 solution.
 Challenger3 is mainly focused on anti-debug and anti-vm tech. code structure is very clear, once you get entry point to main function, first you meet passwd check, in hex view you can find the passwd to go through:
 
+![](https://github.com/emmaharry828/PANWLabyREnthCTF/tree/emmaharry828-ch3)
+
+After going through passwd check, there is a sequence of anti-debug and anti-vm check:
+
+![](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3-SquirtleEntry.png)
+
+when all the check are by-passed, the right image will be generated:
+
+![](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3-answer-pix.png)
+
+we can get  generated jpg file
+
+![answer.jpg](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/answer.jpg)
+
+Then save raw binary to [ch3_raw.txt](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_raw.txt), after clean the space and carriage,etc with code [bit_trim.py](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_bin_trim.py), we can translate binary to asiic with code [bin2as.py](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch3/ch3_bin2as.py)
+
