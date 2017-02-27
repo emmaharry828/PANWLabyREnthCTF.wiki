@@ -56,7 +56,7 @@ Inside CheckPassd function, we can found encrypted key stored. looking at the en
 
 
 # challenger 2 solution.
-Challenger2 is a windows .NET solution. IDA pro can use for static analysis, but dnSpy is better: besides both has decompile and debug function, it does better job for object layout display: form method and property. A quick check of all method, it is straightforward to focus on key_click :), revealing the "secret piano click sequence". that is good part of dynamic analysis: with debugging mode, when you play the piano with fun, the debugger bring you attention to the right method key_click:
+Challenger2 is a windows .NET challenger. IDA pro can use for static analysis, but dnSpy is better: besides both has decompile and debug function, it does better job for object layout display: form method and property. A quick check of all method, it is straightforward to focus on key_click :), revealing the "secret piano click sequence". that is good part of dynamic analysis: with debugging mode, when you play the piano with fun, the debugger bring you attention to the right method key_click:
 
 
 ![](https://github.com/emmaharry828/PANWLabyREnthCTF/blob/emmaharry828-ch2/ch2-key_click.png)
@@ -67,3 +67,7 @@ At the ending of key_click method, you get rewards :): when playing the right pi
 
 
 One funny thing I want to share: personally I think ch2 is easiest one of all the challengers, but it took me most time, almost a week for two reasons: 1. when i first submit the key, i mistakely use a "0" instead of a "O", so it fails, that lead me to think this challenger hide another key somewhere :). 2. I spend a lot time try to find the "hidden right key" in application and in dropped mp4. almost tried all Steganography Tools :). Hmm...
+
+# challenger 3 solution.
+Challenger3 is mainly focused on anti-debug and anti-vm tech. code structure is very clear, once you get entry point to main function, first you meet passwd check, in hex view you can find the passwd to go through:
+
